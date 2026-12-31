@@ -1,0 +1,47 @@
+{
+  "product": "MOC Beam v1",
+  "date": "2026-12-31",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "vram_mib_total": 8188,
+  "runtime": "llama.cpp (llama-completion)",
+  "model": "Qwen3-1.7B-BF16.gguf",
+  "seed": 42,
+  "context_tokens": 2048,
+  "prompt_tokens": 16,
+  "eval_runs": 127,
+  "stock_bf16": {
+    "exit_code": 0,
+    "prompt_eval_ms": 33.14,
+    "prompt_eval_tok_s": 482.76,
+    "eval_ms": 2828.0,
+    "eval_ms_per_tok": 22.27,
+    "eval_tok_s": 44.91,
+    "gpu_sampled_peak_mib": 4891,
+    "gpu_first_sample_mib": 1001,
+    "gpu_peak_delta_mib": 3890
+  },
+  "moc_beam_v1": {
+    "exit_code": 0,
+    "prompt_eval_ms": 48.66,
+    "prompt_eval_tok_s": 328.84,
+    "eval_ms": 2656.54,
+    "eval_ms_per_tok": 20.92,
+    "eval_tok_s": 47.81,
+    "gpu_sampled_peak_mib": 4459,
+    "gpu_first_sample_mib": 989,
+    "gpu_peak_delta_mib": 3470
+  },
+  "comparison": {
+    "decode_speedup": 1.065,
+    "decode_gain_percent": 6.46,
+    "prompt_eval_ratio": 0.681,
+    "gpu_peak_mib_diff": -432,
+    "gpu_delta_mib_diff": -420
+  },
+  "weight_check": {
+    "tensors": 84,
+    "raw_bytes": 2113929216,
+    "packed_bytes": 1586920852,
+    "u16_diff": 0
+  }
+}

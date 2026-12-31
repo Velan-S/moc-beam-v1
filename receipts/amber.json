@@ -1,0 +1,32 @@
+{
+  "product": "MOC Amber v1",
+  "date": "2026-12-30",
+  "gpu": "NVIDIA RTX PRO 5000 Blackwell",
+  "bit_diff": 0,
+  "results": [
+    {
+      "model": "Qwen3-32B",
+      "dtype": "BF16",
+      "raw_gib": 61.024,
+      "packed_gib": 43.472,
+      "size_reduction_pct": 28.76,
+      "bit_diff": 0
+    },
+    {
+      "model": "Qwen3-14B",
+      "dtype": "BF16",
+      "raw_gib": 27.508,
+      "packed_gib": 19.707,
+      "size_reduction_pct": 28.36,
+      "bit_diff": 0
+    },
+    {
+      "model": "Qwen3-30B-A3B",
+      "dtype": "FP8",
+      "raw_gib": 30.217,
+      "packed_gib": 27.711,
+      "size_reduction_pct": 8.29,
+      "bit_diff": 0
+    }
+  ]
+}
