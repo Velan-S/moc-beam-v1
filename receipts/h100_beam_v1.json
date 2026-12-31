@@ -1,0 +1,46 @@
+{
+  "product": "MOC Beam v1",
+  "receipt_type": "datacenter_gpu_linear_microbenchmark",
+  "date": "2026-12-30",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "baseline": "NVIDIA cuBLAS BF16",
+  "compression_ratio": 1.3296,
+  "avg_bits_per_weight": 12.03,
+  "bit_exact_storage": true,
+  "u16_diff": 0,
+  "min_cosine_sim": 0.9999998,
+  "results": [
+    {
+      "layer": "gate_up_proj",
+      "batch_m": 1,
+      "cublas_us": 134.29,
+      "beam_us": 117.39,
+      "latency_ratio": 0.874,
+      "verdict": "win"
+    },
+    {
+      "layer": "gate_up_proj",
+      "batch_m": 8,
+      "cublas_us": 133.32,
+      "beam_us": 122.84,
+      "latency_ratio": 0.921,
+      "verdict": "win"
+    },
+    {
+      "layer": "down_proj",
+      "batch_m": 1,
+      "cublas_us": 66.9,
+      "beam_us": 67.15,
+      "latency_ratio": 1.004,
+      "verdict": "near_parity"
+    },
+    {
+      "layer": "down_proj",
+      "batch_m": 8,
+      "cublas_us": 66.99,
+      "beam_us": 70.07,
+      "latency_ratio": 1.046,
+      "verdict": "slightly_slower"
+    }
+  ]
+}

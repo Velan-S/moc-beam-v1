@@ -1,0 +1,113 @@
+{
+  "product": "MOC Beam v1",
+  "receipt_type": "consumer_gpu_linear_microbenchmark",
+  "date": "2026-12-31",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "vram_gb": 8,
+  "peak_bandwidth_gbs": 272.0,
+  "workload": "Synthetic BF16 matrices matching LLM dimensions, M=1, L2 flushed, 50 timed repetitions",
+  "baseline": "NVIDIA cuBLAS BF16",
+  "avg_bits_per_weight": 12.03,
+  "wins_vs_cublas": "7/7",
+  "peak_effective_bf16_gbs": 292.9,
+  "results": [
+    {
+      "layer": "Qwen3-4B qkv_proj",
+      "shape": [
+        4096,
+        2560
+      ],
+      "raw_mb": 20.0,
+      "beam_mb": 15.0,
+      "cublas_us": 123.9,
+      "beam_us": 95.23,
+      "speedup_vs_cublas": 1.301,
+      "effective_gbs": 220.2,
+      "cosine_sim": 1.0000001
+    },
+    {
+      "layer": "Qwen3-4B gate_up_proj",
+      "shape": [
+        19456,
+        2560
+      ],
+      "raw_mb": 95.0,
+      "beam_mb": 71.4,
+      "cublas_us": 432.13,
+      "beam_us": 400.38,
+      "speedup_vs_cublas": 1.079,
+      "effective_gbs": 248.8,
+      "cosine_sim": 1.0
+    },
+    {
+      "layer": "Qwen3-4B down_proj",
+      "shape": [
+        2560,
+        9728
+      ],
+      "raw_mb": 47.5,
+      "beam_mb": 35.7,
+      "cublas_us": 237.57,
+      "beam_us": 234.5,
+      "speedup_vs_cublas": 1.013,
+      "effective_gbs": 212.4,
+      "cosine_sim": 0.9999999
+    },
+    {
+      "layer": "Llama-8B qkv_proj",
+      "shape": [
+        6144,
+        4096
+      ],
+      "raw_mb": 48.0,
+      "beam_mb": 36.1,
+      "cublas_us": 239.62,
+      "beam_us": 216.06,
+      "speedup_vs_cublas": 1.109,
+      "effective_gbs": 233.0,
+      "cosine_sim": 1.0
+    },
+    {
+      "layer": "Llama-8B gate_up_proj",
+      "shape": [
+        28672,
+        4096
+      ],
+      "raw_mb": 224.0,
+      "beam_mb": 168.4,
+      "cublas_us": 966.66,
+      "beam_us": 801.79,
+      "speedup_vs_cublas": 1.206,
+      "effective_gbs": 292.9,
+      "cosine_sim": 0.9999999
+    },
+    {
+      "layer": "Llama-8B down_proj",
+      "shape": [
+        4096,
+        14336
+      ],
+      "raw_mb": 112.0,
+      "beam_mb": 84.2,
+      "cublas_us": 501.76,
+      "beam_us": 450.56,
+      "speedup_vs_cublas": 1.114,
+      "effective_gbs": 260.7,
+      "cosine_sim": 1.0
+    },
+    {
+      "layer": "Qwen3-14B down_proj",
+      "shape": [
+        5120,
+        17408
+      ],
+      "raw_mb": 170.0,
+      "beam_mb": 127.8,
+      "cublas_us": 742.4,
+      "beam_us": 655.36,
+      "speedup_vs_cublas": 1.133,
+      "effective_gbs": 272.0,
+      "cosine_sim": 1.0
+    }
+  ]
+}
